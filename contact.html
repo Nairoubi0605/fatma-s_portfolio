@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacter Fatma Bensfar.">
+    <title>Contact | Fatma Bensfar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header" id="top">
+        <a class="logo" href="index.html">Fatma<span>.</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <nav class="main-nav">
+            <a href="index.html">Accueil</a>
+            <a href="competences.html">Compétences</a>
+            <a href="realisations.html">Réalisations</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-toggle" aria-label="Changer le thème">☾</button>
+    </header>
+
+    <main class="container page-content">
+        <div class="page-heading">
+            <p class="eyebrow">Restons en contact</p>
+            <h1>Envoyez-moi un <span>message</span></h1>
+            <p>Vous pouvez utiliser le formulaire ci-dessous pour me contacter.</p>
+        </div>
+
+        <div class="contact-layout">
+            <section class="content-panel contact-form-panel">
+                <h2>Formulaire de contact</h2>
+                <form id="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom">
+                            <small class="error-message"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="prenom">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom">
+                            <small class="error-message"></small>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@email.com">
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="objet">Objet</label>
+                        <select id="objet" name="objet">
+                            <option value="">Choisissez un objet</option>
+                            <option value="Question">Question</option>
+                            <option value="Collaboration">Collaboration</option>
+                            <option value="Stage">Proposition de stage</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Votre message (20 caractères minimum)"></textarea>
+                        <small class="error-message"></small>
+                    </div>
+                    <button class="button" type="submit">Envoyer le message</button>
+                    <p id="form-success" class="success-message" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <aside class="contact-aside">
+                <div class="content-panel">
+                    <h2>Mes coordonnées</h2>
+                    <p class="contact-detail"><strong>Email</strong><br><a href="mailto:fatma.bensfar@example.com">fatma.bensfar@example.com</a></p>
+                    <p class="contact-detail"><strong>Ville</strong><br>Mahdia, Tunisie</p>
+                    <p class="contact-detail"><strong>Réseaux</strong><br><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></p>
+                </div>
+                <div class="contact-decoration">Merci pour votre visite ♡</div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 Fatma Bensfar. Tous droits réservés.</p>
+            <div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div>
+            <a href="#top">Retour en haut ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
