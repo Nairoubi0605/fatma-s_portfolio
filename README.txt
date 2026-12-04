@@ -15,7 +15,6 @@ Le site contient quatre pages :
 - HTML5 : structure des pages.
 - CSS3 : mise en forme, Flexbox, Grid et responsive design.
 - JavaScript : menu mobile, mode sombre et validation du formulaire.
-Aucun framework ou bibliothèque externe n'est utilisé.
 
 3. Interaction JavaScript personnalisée
 ---------------------------------------
@@ -68,8 +67,5 @@ Vérifier et modifier avant la remise :
 
 8. Tester le site
 -----------------
-Ouvrir index.html dans un navigateur.
-Tester les quatre pages, les liens, le menu sur petit écran,
-le bouton du thème et les erreurs du formulaire.
-Le formulaire est une démonstration côté navigateur : il ne transmet pas
-réellement un email à un serveur.
+
+

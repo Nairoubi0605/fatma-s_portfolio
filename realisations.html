@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projets et réalisations de Fatma Bensfar.">
+    <meta name="description" content="Découvrez les projets web de Fatma Bensfar : boutique de mode, calculatrices et application météo.">
     <title>Réalisations | Fatma Bensfar</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
@@ -11,13 +11,18 @@
 <body>
     <header class="site-header" id="top">
         <a class="logo" href="index.html">Fatma<span>.</span></a>
-        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            ☰
+        </button>
+
         <nav class="main-nav">
             <a href="index.html">Accueil</a>
             <a href="competences.html">Compétences</a>
             <a class="active" href="realisations.html">Réalisations</a>
             <a href="contact.html">Contact</a>
         </nav>
+
         <button class="theme-toggle" aria-label="Changer le thème">☾</button>
     </header>
 
@@ -25,34 +30,121 @@
         <div class="page-heading">
             <p class="eyebrow">Mon travail</p>
             <h1>Mes <span>réalisations</span></h1>
-            <p>Une sélection de projets et de travaux réalisés pendant mon apprentissage.</p>
+            <p>Découvrez une sélection de projets réalisés pendant mon apprentissage du développement web.</p>
         </div>
 
-        <section class="project-grid">
+        <section class="project-grid" aria-label="Mes projets">
             <article class="project-card">
-                <div class="project-art art-one" role="img" aria-label="Illustration abstraite d'un site web">WEB</div>
-                <div class="project-info"><span class="project-type">Développement web</span><h2>Page web personnelle</h2><p>Création d'une page web pour présenter un profil et organiser les informations avec une structure HTML claire.</p><p class="technologies">HTML5 · CSS3</p><p class="project-date">Date : 2026</p></div>
+                <div class="project-art art-one" role="img" aria-label="Illustration d'une calculatrice web">
+                    <img src="images/cal.webp" alt="">
+                </div>
+                <div class="project-info">
+                    <span class="project-type">Application web</span>
+                    <h2>Calculatrice web</h2>
+                    <p>
+                        Une calculatrice interactive permettant d’effectuer les opérations
+                        arithmétiques courantes grâce à une interface simple et intuitive.
+                    </p>
+                    <p class="technologies">HTML5 · CSS3 · JavaScript</p>
+                    <p class="project-date">Date : 2026</p>
+                    <a
+                        class="project-link"
+                        href="https://github.com/Nairoubi0605/calculatrice-web"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Voir le projet sur GitHub ↗
+                    </a>
+                </div>
             </article>
+
             <article class="project-card">
-                <div class="project-art art-two" role="img" aria-label="Illustration abstraite d'une interface">UI</div>
-                <div class="project-info"><span class="project-type">Design</span><h2>Maquette d'interface</h2><p>Réflexion sur la disposition des éléments, les couleurs et la lisibilité d'une interface utilisateur.</p><p class="technologies">Design · Organisation</p><p class="project-date">Date : 2026</p></div>
+                <div class="project-art art-two" role="img" aria-label="Illustration d'une boutique de mode en ligne">
+                    <img src="images/web-store.webp" alt="">
+                </div>
+                <div class="project-info">
+                    <span class="project-type">Site e-commerce</span>
+                    <h2>Boutique de mode</h2>
+                    <p>
+                        Un site e-commerce consacré à la mode, conçu pour présenter des
+                        vêtements et accessoires dans un catalogue clair et agréable à parcourir.
+                    </p>
+                    <p class="technologies">HTML5 · CSS3 · JavaScript</p>
+                    <p class="project-date">Date : 2026</p>
+                    <a
+                        class="project-link"
+                        href="https://github.com/Nairoubi0605/fashion-store"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Voir le projet sur GitHub ↗
+                    </a>
+                </div>
             </article>
+
             <article class="project-card">
-                <div class="project-art art-three" role="img" aria-label="Illustration abstraite de code">CODE</div>
-                <div class="project-info"><span class="project-type">Programmation</span><h2>Exercices de programmation</h2><p>Réalisation d'exercices pour pratiquer la logique, les conditions, les boucles et les fonctions.</p><p class="technologies">Python · Algorithmique</p><p class="project-date">Date : 2026</p></div>
+                <div class="project-art art-three" role="img" aria-label="Illustration d'une application météo">
+                    <img src="images/met.webp" alt="">
+                </div>
+                <div class="project-info">
+                    <span class="project-type">Application web</span>
+                    <h2>Application météo</h2>
+                    <p>
+                        Une application météo qui permet de consulter les conditions
+                        météorologiques d’une ville et de retrouver rapidement les informations utiles.
+                    </p>
+                    <p class="technologies">HTML5 · CSS3 · JavaScript</p>
+                    <p class="project-date">Date : 2026</p>
+                    <a
+                        class="project-link"
+                        href="https://github.com/Nairoubi0605/application-web"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Voir le projet sur GitHub ↗
+                    </a>
+                </div>
             </article>
+
             <article class="project-card">
-                <div class="project-art art-four" role="img" aria-label="Illustration abstraite de portfolio">FB</div>
-                <div class="project-info"><span class="project-type">Projet personnel</span><h2>Portfolio personnel</h2><p>Conception de ce portfolio pour présenter mon profil, mes compétences, mon parcours et mes réalisations.</p><p class="technologies">HTML5 · CSS3 · JavaScript</p><p class="project-date">Date : 2026</p></div>
+                <div class="project-art art-four" role="img" aria-label="Illustration d'une calculatrice de garde">
+                    <img src="images/grades.webp" alt="">
+                </div>
+                <div class="project-info">
+                    <span class="project-type">Application web</span>
+                    <h2>Calculatrice de garde</h2>
+                    <p>
+                        Un outil de calcul qui aide à estimer la rémunération liée aux gardes
+                        à partir des informations saisies par l’utilisateur.
+                    </p>
+                    <p class="technologies">HTML5 · CSS3 · JavaScript</p>
+                    <p class="project-date">Date : 2026</p>
+                    <a
+                        class="project-link"
+                        href="https://github.com/YOUR-USERNAME/YOUR-GARDE-CALCULATOR-REPO"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Voir le projet sur GitHub ↗
+                    </a>
+                </div>
             </article>
         </section>
-        <p class="small-hint">Remplacez ces exemples par vos vrais projets, captures d'écran, dates et liens lorsque vous les aurez.</p>
     </main>
 
     <footer class="site-footer">
         <div class="container footer-content">
             <p>© 2026 Fatma Bensfar. Tous droits réservés.</p>
-            <div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+
             <a href="#top">Retour en haut ↑</a>
         </div>
     </footer>

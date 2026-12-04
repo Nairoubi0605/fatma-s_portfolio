@@ -45,9 +45,6 @@ button, input, select, textarea { font: inherit; }
     gap: 20px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    z-index: 10;
 }
 
 .logo {
@@ -447,3 +444,25 @@ body.dark .button-light { background: #49303e; color: #f0a6c0; }
 .progress .level-70 { width: 70%; }
 .progress .level-55 { width: 55%; }
 .progress .level-45 { width: 45%; }
+
+.project-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    background-color: #c75383;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-link:hover {
+    background-color: #a83d69;
+    transform: translateY(-2px);
+}
+
+.project-link:focus-visible {
+    outline: 3px solid #252033;
+    outline-offset: 3px;
+}
