@@ -1,3 +1,5 @@
+
+/* Couleurs et ombres principales utilisées sur tout le site */
 :root {
     --primary: #c65b83;
     --primary-dark: #9d3e64;
@@ -11,14 +13,19 @@
     --shadow: 0 8px 25px rgba(157, 62, 100, 0.09);
 }
 
+/* Réinitialisation des marges et des espacements pour tous les éléments */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+/* Défilement fluide lors du déplacement vers une section de la page */
+html {
+    scroll-behavior: smooth;
+}
 
+/* Styles généraux du corps de la page */
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: var(--background);
@@ -27,15 +34,27 @@ body {
     transition: background 0.3s, color 0.3s;
 }
 
-a { color: inherit; text-decoration: none; }
+/* Apparence générale des liens */
+a {
+    color: inherit;
+    text-decoration: none;
+}
 
-button, input, select, textarea { font: inherit; }
+/* Police uniforme pour les boutons et les champs de formulaire */
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
 
+/* Conteneur centré qui limite la largeur du contenu */
 .container {
-    width:  min(1100px, 90%);
+    width: min(1100px, 90%);
     margin: 0 auto;
 }
 
+/* En-tête du site : logo, navigation et boutons */
 .site-header {
     min-height: 76px;
     padding: 12px 5%;
@@ -47,6 +66,7 @@ button, input, select, textarea { font: inherit; }
     border-bottom: 1px solid var(--border);
 }
 
+/* Style du logo affiché dans l'en-tête */
 .logo {
     color: var(--text);
     font-size: 1.55rem;
@@ -54,14 +74,21 @@ button, input, select, textarea { font: inherit; }
     letter-spacing: -1px;
 }
 
-.logo span, h1 span, .page-heading h1 span { color: var(--primary); }
+/* Couleur des mots mis en évidence dans le logo et les titres */
+.logo span,
+h1 span,
+.page-heading h1 span {
+    color: var(--primary);
+}
 
+/* Organisation horizontale des liens de navigation */
 .main-nav {
     display: flex;
     align-items: center;
     gap: 8px;
 }
 
+/* Apparence des liens du menu */
 .main-nav a {
     padding: 9px 13px;
     border-radius: 20px;
@@ -70,12 +97,16 @@ button, input, select, textarea { font: inherit; }
     transition: 0.25s;
 }
 
-.main-nav a:hover, .main-nav a.active {
+/* Mise en évidence du lien survolé ou de la page active */
+.main-nav a:hover,
+.main-nav a.active {
     color: var(--primary-dark);
     background: var(--pink-light);
 }
 
-.theme-toggle, .menu-toggle {
+/* Apparence commune des boutons de thème et de menu */
+.theme-toggle,
+.menu-toggle {
     border: 0;
     cursor: pointer;
     border-radius: 50%;
@@ -87,9 +118,18 @@ button, input, select, textarea { font: inherit; }
     transition: 0.25s;
 }
 
-.theme-toggle:hover, .menu-toggle:hover { transform: translateY(-2px); }
-.menu-toggle { display: none; }
+/* Petit déplacement vers le haut au survol des boutons */
+.theme-toggle:hover,
+.menu-toggle:hover {
+    transform: translateY(-2px);
+}
 
+/* Le bouton de menu est masqué sur les grands écrans */
+.menu-toggle {
+    display: none;
+}
+
+/* Section d'introduction : texte et illustration côte à côte */
 .hero {
     min-height: 510px;
     display: flex;
@@ -100,7 +140,12 @@ button, input, select, textarea { font: inherit; }
     padding-bottom: 65px;
 }
 
-.hero-text { flex: 1.3; }
+/* Donne davantage d'espace à la partie texte de l'introduction */
+.hero-text {
+    flex: 1.3;
+}
+
+/* Petit texte introductif au-dessus du titre principal */
 .eyebrow {
     color: var(--primary);
     font-size: 0.82rem;
@@ -110,6 +155,7 @@ button, input, select, textarea { font: inherit; }
     margin-bottom: 12px;
 }
 
+/* Style général des titres principaux */
 h1 {
     font-size: clamp(2.2rem, 5vw, 3.7rem);
     line-height: 1.15;
@@ -117,14 +163,20 @@ h1 {
     letter-spacing: -1.5px;
 }
 
+/* Sous-titre de la section d'introduction */
 .hero h2 {
     font-size: 1.25rem;
     color: var(--primary-dark);
     margin-bottom: 16px;
 }
 
-.intro { color: var(--muted); max-width: 650px; }
+/* Texte de présentation avec une largeur maximale */
+.intro {
+    color: var(--muted);
+    max-width: 650px;
+}
 
+/* Groupe de boutons de l'introduction */
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -132,6 +184,7 @@ h1 {
     margin-top: 27px;
 }
 
+/* Style commun des boutons principaux */
 .button {
     display: inline-block;
     border: 0;
@@ -144,19 +197,25 @@ h1 {
     transition: 0.25s;
 }
 
+/* Changement de couleur, déplacement et ombre au survol du bouton */
 .button:hover {
     background: var(--primary-dark);
     transform: translateY(-3px);
     box-shadow: var(--shadow);
 }
 
+/* Variante claire du bouton */
 .button-light {
     color: var(--primary-dark);
     background: var(--pink-light);
 }
 
-.button-light:hover { color: white; }
+/* Le texte du bouton clair devient blanc au survol */
+.button-light:hover {
+    color: white;
+}
 
+/* Organisation de l'illustration dans la section d'introduction */
 .hero-visual {
     flex: 0.8;
     display: flex;
@@ -165,6 +224,7 @@ h1 {
     gap: 18px;
 }
 
+/* Apparence de l'avatar circulaire avec un dégradé */
 .avatar {
     width: 260px;
     height: 260px;
@@ -178,34 +238,73 @@ h1 {
     box-shadow: 18px 18px 0 var(--pink-light);
 }
 
-.small-note { color: var(--muted); font-size: 0.9rem; }
+/* Petite note affichée sous l'illustration */
+.small-note {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
 
-.section { padding-top: 35px; padding-bottom: 80px; }
-.section-heading, .page-heading { text-align: center; margin-bottom: 35px; }
-.section-heading h2, .content-panel h2 { font-size: 1.65rem; margin-bottom: 8px; }
-.section-heading > p:last-child, .page-heading > p:last-child { color: var(--muted); }
+/* Espacement vertical commun aux sections */
+.section {
+    padding-top: 35px;
+    padding-bottom: 80px;
+}
 
+/* Centrage des titres de section et de page */
+.section-heading,
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Taille et espacement des titres de section et des panneaux */
+.section-heading h2,
+.content-panel h2 {
+    font-size: 1.65rem;
+    margin-bottom: 8px;
+}
+
+/* Couleur atténuée des descriptions sous les titres */
+.section-heading > p:last-child,
+.page-heading > p:last-child {
+    color: var(--muted);
+}
+
+/* Grille utilisée pour organiser des cartes */
 .card-grid {
     display: grid;
     gap: 22px;
 }
-.card-grid.three { grid-template-columns: repeat(3, 1fr); }
 
-.info-card, .content-panel, .project-card {
+/* Affiche trois colonnes dans les grilles prévues à cet effet */
+.card-grid.three {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Style commun des cartes, panneaux de contenu et cartes de projets */
+.info-card,
+.content-panel,
+.project-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 16px;
     box-shadow: var(--shadow);
 }
 
+/* Espacement intérieur et transition des cartes d'information */
 .info-card {
     padding: 27px;
     transition: 0.25s;
 }
-.info-card:hover, .project-card:hover {
+
+/* Soulève les cartes au survol et renforce leur ombre */
+.info-card:hover,
+.project-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 14px 30px rgba(157, 62, 100, 0.14);
 }
+
+/* Icône décorative placée dans une carte d'information */
 .card-icon {
     width: 45px;
     height: 45px;
@@ -217,16 +316,36 @@ h1 {
     font-size: 1.35rem;
     margin-bottom: 17px;
 }
-.info-card h3 { margin-bottom: 9px; }
-.info-card p { color: var(--muted); margin-bottom: 16px; }
-.text-link { color: var(--primary-dark); font-weight: 700; }
-.text-link:hover { text-decoration: underline; }
 
+/* Espacement sous les titres et paragraphes des cartes */
+.info-card h3 {
+    margin-bottom: 9px;
+}
+
+.info-card p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+/* Apparence des liens placés dans le texte */
+.text-link {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+/* Souligne le lien lorsque le pointeur le survole */
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* Section de citation avec fond coloré et texte centré */
 .quote-section {
     background: var(--pink-light);
     padding: 55px 0;
     text-align: center;
 }
+
+/* Limite la largeur et définit la couleur du texte de la citation */
 .quote-content h2 {
     max-width: 760px;
     margin: 0 auto;
@@ -234,19 +353,49 @@ h1 {
     font-size: clamp(1.4rem, 3vw, 2rem);
 }
 
-.page-content { padding-top: 65px; padding-bottom: 80px; }
-.page-heading { margin-bottom: 42px; }
-.page-heading h1 { font-size: clamp(2rem, 4vw, 3rem); }
-.content-panel { padding: 28px; margin-bottom: 24px; }
-.section-description, .small-hint { color: var(--muted); }
-.small-hint { font-size: 0.85rem; margin-top: 15px; }
+/* Espacement du contenu des pages secondaires */
+.page-content {
+    padding-top: 65px;
+    padding-bottom: 80px;
+}
 
+/* Ajuste l'espacement sous le titre des pages secondaires */
+.page-heading {
+    margin-bottom: 42px;
+}
+
+/* Taille adaptative du titre des pages secondaires */
+.page-heading h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+/* Espacement intérieur des panneaux et séparation entre eux */
+.content-panel {
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+/* Couleur atténuée pour les descriptions et les petites indications */
+.section-description,
+.small-hint {
+    color: var(--muted);
+}
+
+/* Taille et espacement des petites indications */
+.small-hint {
+    font-size: 0.85rem;
+    margin-top: 15px;
+}
+
+/* Grille à deux colonnes pour présenter les compétences */
 .skills-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 22px 35px;
     margin-top: 25px;
 }
+
+/* Aligne le nom et le niveau d'une compétence */
 .skill-label {
     display: flex;
     justify-content: space-between;
@@ -254,13 +403,23 @@ h1 {
     margin-bottom: 8px;
     font-weight: 700;
 }
-.skill-label span:last-child { color: var(--muted); font-size: 0.85rem; font-weight: 400; }
+
+/* Style du niveau affiché à côté du nom de compétence */
+.skill-label span:last-child {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+/* Fond de la barre de progression */
 .progress {
     height: 9px;
     border-radius: 10px;
     overflow: hidden;
     background: var(--pink-light);
 }
+
+/* Partie colorée qui représente le niveau de progression */
 .progress span {
     display: block;
     height: 100%;
@@ -268,7 +427,15 @@ h1 {
     background: var(--primary);
 }
 
-.tag-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+/* Disposition flexible des étiquettes */
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+/* Apparence d'une étiquette */
 .tag {
     display: inline-block;
     background: var(--pink-light);
@@ -277,10 +444,26 @@ h1 {
     border-radius: 20px;
     font-size: 0.9rem;
 }
-.subheading { margin-top: 25px; margin-bottom: 10px; }
-.language-list { display: flex; flex-wrap: wrap; gap: 12px 28px; color: var(--muted); }
 
-.timeline { margin-top: 22px; }
+/* Espacement des sous-titres et de la liste de langues */
+.subheading {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.language-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    color: var(--muted);
+}
+
+/* Espace au-dessus de la chronologie */
+.timeline {
+    margin-top: 22px;
+}
+
+/* Présentation d'une entrée de chronologie avec date et contenu */
 .timeline-item {
     display: grid;
     grid-template-columns: 170px 1fr;
@@ -290,6 +473,8 @@ h1 {
     border-left: 2px solid var(--pink-light);
     position: relative;
 }
+
+/* Ajoute un repère circulaire sur la ligne de la chronologie */
 .timeline-item::before {
     content: "";
     position: absolute;
@@ -300,15 +485,32 @@ h1 {
     border-radius: 50%;
     background: var(--primary);
 }
-.timeline-date { color: var(--primary-dark); font-weight: 700; }
-.timeline-item p { color: var(--muted); }
 
+/* Mise en valeur de la date de chaque entrée */
+.timeline-date {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+/* Couleur du texte descriptif de la chronologie */
+.timeline-item p {
+    color: var(--muted);
+}
+
+/* Grille des projets sur deux colonnes */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
 }
-.project-card { overflow: hidden; transition: 0.25s; }
+
+/* Masque le contenu qui dépasse des cartes de projet */
+.project-card {
+    overflow: hidden;
+    transition: 0.25s;
+}
+
+/* Zone visuelle colorée en haut de chaque carte de projet */
 .project-art {
     min-height: 180px;
     display: grid;
@@ -318,28 +520,97 @@ h1 {
     font-weight: 800;
     letter-spacing: 5px;
 }
-.art-one { background: linear-gradient(135deg, #d8759a, #f2b6ca); }
-.art-two { background: linear-gradient(135deg, #9e6b86, #e6a6bf); }
-.art-three { background: linear-gradient(135deg, #bd7192, #e6c0d0); }
-.art-four { background: linear-gradient(135deg, #a94d73, #e58eae); }
-.project-info { padding: 22px; }
-.project-type { color: var(--primary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; }
-.project-info h2 { font-size: 1.25rem; margin: 6px 0 9px; }
-.project-info p { color: var(--muted); }
-.project-info .technologies { color: var(--primary-dark); font-weight: 700; margin-top: 13px; }
-.project-date { font-size: 0.85rem; margin-top: 5px; }
 
+/* Dégradés de couleur pour les illustrations des projets */
+.art-one {
+    background: linear-gradient(135deg, #d8759a, #f2b6ca);
+}
+
+.art-two {
+    background: linear-gradient(135deg, #9e6b86, #e6a6bf);
+}
+
+.art-three {
+    background: linear-gradient(135deg, #bd7192, #e6c0d0);
+}
+
+.art-four {
+    background: linear-gradient(135deg, #a94d73, #e58eae);
+}
+
+/* Espacement de la partie texte des projets */
+.project-info {
+    padding: 22px;
+}
+
+/* Style de la catégorie du projet */
+.project-type {
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Taille et espacement du titre d'un projet */
+.project-info h2 {
+    font-size: 1.25rem;
+    margin: 6px 0 9px;
+}
+
+/* Couleur atténuée de la description du projet */
+.project-info p {
+    color: var(--muted);
+}
+
+/* Mise en valeur de la liste des technologies utilisées */
+.project-info .technologies {
+    color: var(--primary-dark);
+    font-weight: 700;
+    margin-top: 13px;
+}
+
+/* Taille et espacement de la date du projet */
+.project-date {
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+/* Organisation des panneaux de contact en colonnes */
 .contact-layout {
     display: grid;
     grid-template-columns: 1.5fr 0.8fr;
     gap: 25px;
     align-items: start;
 }
-.contact-form-panel { margin: 0; }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.form-group { margin-top: 17px; }
-.form-group label { display: block; font-weight: 700; margin-bottom: 7px; }
-.form-group input, .form-group select, .form-group textarea {
+
+/* Supprime la marge sous le panneau contenant le formulaire */
+.contact-form-panel {
+    margin: 0;
+}
+
+/* Aligne deux champs du formulaire sur la même ligne */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Espacement entre les groupes de champs du formulaire */
+.form-group {
+    margin-top: 17px;
+}
+
+/* Affichage des étiquettes au-dessus des champs */
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+/* Style commun des champs de saisie du formulaire */
+.form-group input,
+.form-group select,
+.form-group textarea {
     width: 100%;
     padding: 12px 13px;
     color: var(--text);
@@ -348,18 +619,62 @@ h1 {
     border-radius: 8px;
     outline: none;
 }
-.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+
+/* Mise en évidence du champ lorsque l'utilisateur le sélectionne */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
     border-color: var(--primary);
     box-shadow: 0 0 0 3px rgba(198, 91, 131, 0.12);
 }
-.form-group textarea { resize: vertical; }
-.form-group .invalid { border-color: #d33b55; }
-.error-message { display: block; min-height: 18px; color: #d33b55; font-size: 0.82rem; }
-.contact-form-panel .button { margin-top: 15px; }
-.success-message { color: #218653; margin-top: 14px; font-weight: 700; }
-.contact-detail { margin-top: 22px; color: var(--muted); }
-.contact-detail strong { color: var(--text); }
-.contact-detail a { color: var(--primary-dark); }
+
+/* Autorise uniquement le redimensionnement vertical de la zone de texte */
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Bordure rouge pour un champ signalé comme invalide */
+.form-group .invalid {
+    border-color: #d33b55;
+}
+
+/* Présentation des messages d'erreur du formulaire */
+.error-message {
+    display: block;
+    min-height: 18px;
+    color: #d33b55;
+    font-size: 0.82rem;
+}
+
+/* Espacement du bouton d'envoi du formulaire */
+.contact-form-panel .button {
+    margin-top: 15px;
+}
+
+/* Présentation du message de confirmation */
+.success-message {
+    color: #218653;
+    margin-top: 14px;
+    font-weight: 700;
+}
+
+/* Espacement et couleur des coordonnées de contact */
+.contact-detail {
+    margin-top: 22px;
+    color: var(--muted);
+}
+
+/* Met en valeur les libellés dans les coordonnées */
+.contact-detail strong {
+    color: var(--text);
+}
+
+/* Couleur des liens de contact */
+.contact-detail a {
+    color: var(--primary-dark);
+}
+
+/* Bloc décoratif dans la section de contact */
 .contact-decoration {
     margin-top: 20px;
     padding: 28px;
@@ -371,11 +686,14 @@ h1 {
     font-weight: 700;
 }
 
+/* Pied de page du site */
 .site-footer {
     padding: 24px 0;
     background: var(--surface);
     border-top: 1px solid var(--border);
 }
+
+/* Aligne le contenu du pied de page */
 .footer-content {
     display: flex;
     justify-content: space-between;
@@ -384,10 +702,19 @@ h1 {
     color: var(--muted);
     font-size: 0.9rem;
 }
-.social-links { display: flex; gap: 17px; }
-.site-footer a:hover { color: var(--primary); }
 
-/* Thème sombre : les variables changent les couleurs de tout le site. */
+/* Disposition des liens vers les réseaux sociaux */
+.social-links {
+    display: flex;
+    gap: 17px;
+}
+
+/* Change la couleur des liens au survol dans le pied de page */
+.site-footer a:hover {
+    color: var(--primary);
+}
+
+/* Thème sombre : remplace les couleurs principales du site */
 body.dark {
     --background: #211a20;
     --surface: #2d232b;
@@ -400,22 +727,55 @@ body.dark {
     --primary-dark: #f0a6c0;
     --shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
 }
-body.dark .quote-section { background: #49303e; }
-body.dark .quote-content h2 { color: #f0a6c0; }
-body.dark .button-light { background: #49303e; color: #f0a6c0; }
 
-/* Tablette */
-@media (max-width: 900px) {
-    .hero { gap: 25px; }
-    .avatar { width: 210px; height: 210px; }
-    .card-grid.three { grid-template-columns: repeat(2, 1fr); }
-    .contact-layout { grid-template-columns: 1fr; }
+/* Ajuste les couleurs de certaines sections en thème sombre */
+body.dark .quote-section {
+    background: #49303e;
 }
 
-/* Téléphone */
+body.dark .quote-content h2 {
+    color: #f0a6c0;
+}
+
+body.dark .button-light {
+    background: #49303e;
+    color: #f0a6c0;
+}
+
+/* Adaptations de la mise en page pour les écrans de tablette */
+@media (max-width: 900px) {
+    .hero {
+        gap: 25px;
+    }
+
+    .avatar {
+        width: 210px;
+        height: 210px;
+    }
+
+    .card-grid.three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Adaptations de la mise en page pour les téléphones */
 @media (max-width: 600px) {
-    .site-header { min-height: 68px; flex-wrap: wrap; }
-    .menu-toggle { display: block; margin-left: auto; }
+    .site-header {
+        min-height: 68px;
+        flex-wrap: wrap;
+    }
+
+    /* Affiche le bouton de menu et le place à droite */
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    /* Menu vertical replié par défaut sur téléphone */
     .main-nav {
         display: none;
         order: 4;
@@ -424,27 +784,101 @@ body.dark .button-light { background: #49303e; color: #f0a6c0; }
         align-items: stretch;
         padding: 8px 0;
     }
-    .main-nav.open { display: flex; }
-    .main-nav a { text-align: center; }
-    .theme-toggle { width: 38px; height: 38px; }
-    .hero { flex-direction: column-reverse; text-align: center; padding-top: 45px; }
-    .hero-actions { justify-content: center; }
-    .avatar { width: 175px; height: 175px; font-size: 3.5rem; }
-    .card-grid.three, .project-grid, .skills-grid { grid-template-columns: 1fr; }
-    .section { padding-bottom: 55px; }
-    .page-content { padding-top: 45px; }
-    .content-panel { padding: 21px; }
-    .form-row { grid-template-columns: 1fr; gap: 0; }
-    .timeline-item { grid-template-columns: 1fr; gap: 5px; }
-    .footer-content { flex-direction: column; text-align: center; }
+
+    /* Affiche le menu quand la classe "open" est ajoutée */
+    .main-nav.open {
+        display: flex;
+    }
+
+    /* Centre les liens du menu mobile */
+    .main-nav a {
+        text-align: center;
+    }
+
+    /* Réduit la taille du bouton de thème */
+    .theme-toggle {
+        width: 38px;
+        height: 38px;
+    }
+
+    /* Place l'illustration au-dessus du texte dans l'introduction */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 45px;
+    }
+
+    /* Centre les boutons de l'introduction */
+    .hero-actions {
+        justify-content: center;
+    }
+
+    /* Réduit l'avatar sur les petits écrans */
+    .avatar {
+        width: 175px;
+        height: 175px;
+        font-size: 3.5rem;
+    }
+
+    /* Affiche les cartes et les compétences sur une seule colonne */
+    .card-grid.three,
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Réduit l'espace inférieur des sections */
+    .section {
+        padding-bottom: 55px;
+    }
+
+    /* Réduit l'espace supérieur du contenu des pages */
+    .page-content {
+        padding-top: 45px;
+    }
+
+    /* Réduit l'espace intérieur des panneaux */
+    .content-panel {
+        padding: 21px;
+    }
+
+    /* Affiche les champs du formulaire les uns sous les autres */
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    /* Place la date au-dessus du contenu dans la chronologie */
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    /* Aligne verticalement le contenu du pied de page */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
 }
 
-/* Largeurs des barres de compétences */
-.progress .level-75 { width: 75%; }
-.progress .level-70 { width: 70%; }
-.progress .level-55 { width: 55%; }
-.progress .level-45 { width: 45%; }
+/* Définit la largeur des différents niveaux des barres de compétences */
+.progress .level-75 {
+    width: 75%;
+}
 
+.progress .level-70 {
+    width: 70%;
+}
+
+.progress .level-55 {
+    width: 55%;
+}
+
+.progress .level-45 {
+    width: 45%;
+}
+
+/* Style des liens vers les projets */
 .project-link {
     display: inline-block;
     margin-top: 0.5rem;
@@ -457,11 +891,13 @@ body.dark .button-light { background: #49303e; color: #f0a6c0; }
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
+/* Change la couleur et soulève légèrement le lien au survol */
 .project-link:hover {
     background-color: #a83d69;
     transform: translateY(-2px);
 }
 
+/* Contour visible au clavier pour faciliter l'accessibilité */
 .project-link:focus-visible {
     outline: 3px solid #252033;
     outline-offset: 3px;
