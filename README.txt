@@ -51,21 +51,11 @@ Fatma_Bensfar_Portfolio/
 |-- images/
 
 6. Ressources
--------------
+----------------
 - Projet réalisé à partir du cahier des charges du cours Développement Web 1.
 - HTML, CSS et JavaScript écrits pour ce projet.
 - Les illustrations de projets et l'avatar sont des formes CSS, sans image externe.
 
-7. Informations à personnaliser
--------------------------------
-Vérifier et modifier avant la remise :
-- Groupe et numéro d'inscription.
-- Email et liens personnels LinkedIn / GitHub.
-- Niveaux réels des compétences et langues.
-- Projets, descriptions, dates et captures d'écran.
-- Interaction JavaScript correspondant au dernier chiffre du numéro étudiant.
-
 8. Tester le site
 -----------------
-
-
+https://fatma-sportfolio.vercel.app/
